@@ -1,0 +1,17 @@
+{
+  "name": "mob-cli-tui-crossplatform-packaging",
+  "displayName": "Packaging Cross-Platform CLI and TUI Tools for macOS, Windows, and Linux (Đóng gói Công cụ CLI và TUI Đa nền tảng cho macOS, Windows và Linux)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mob-cli-tui-crossplatform-packaging",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Packaging Cross-Platform CLI and TUI Tools for macOS, Windows, and Linux | Đóng gói Công cụ CLI và TUI Đa nền tảng cho macOS, Windows và Linux - Thiết kế và đóng gói ứng dụng CLI",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply mob-cli-tui-crossplatform-packaging (Đóng gói Công cụ CLI và TUI Đa nền tảng cho macOS, Windows và Linux) to my current task",
+    "Validate inputs and checklist for mob-cli-tui-crossplatform-packaging"
+  ]
+}
